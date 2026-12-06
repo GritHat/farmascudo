@@ -451,7 +451,7 @@ async function handler(req, res) {
   }
   let p;
   try { p = normalize(decodeURIComponent(url.pathname)).replace(/^(\.\.[/\\])+/, ''); } catch { res.writeHead(400); return res.end(); }
-  if (p === '/') { res.writeHead(302, { Location: '/app/' }); return res.end(); }
+  if (/^[/\\]$/.test(p)) { res.writeHead(302, { Location: '/app/' }); return res.end(); } // su Windows normalize('/') dà '\\'
   // Solo le cartelle pubbliche: l'app, le pagine di prova e l'estensione (caricata anche dalle pagine di prova).
   // Mai il resto del progetto (dati del centro, programmi, file di compilazione con percorsi del computer).
   if (!/^[/\\](app|demo|extension)([/\\]|$)/.test(p) || /(^|[/\\])(\.|_metadata([/\\]|$))/.test(p)) { res.writeHead(404, { 'Content-Type': 'text/plain; charset=utf-8' }); return res.end('Non trovato'); }

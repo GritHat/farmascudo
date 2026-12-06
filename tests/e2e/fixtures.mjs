@@ -35,6 +35,10 @@ export { expect };
 
 /** Violazioni di accessibilità gravi o critiche (WCAG 2.1 A/AA) nella pagina o in una sua parte. */
 export async function a11y(page, include) {
+  // Prima si aspettano le animazioni di comparsa: durante una dissolvenza il contrasto misurato è più basso di quello reale
+  await page.evaluate(() => Promise.all(document.getAnimations()
+    .filter(a => Number.isFinite(a.effect?.getComputedTiming().endTime))
+    .map(a => a.finished.catch(() => {}))));
   let b = new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa']);
   if (include) b = b.include(include);
   const { violations } = await b.analyze();

@@ -1,7 +1,8 @@
 // App FarmaScudo servita dal centro di controllo: configurazione in un clic, controllo di un contenuto, schermata di blocco.
 import { test, expect, a11y, horizontalOverflow } from './fixtures.mjs';
 
-test.describe.configure({ mode: 'serial' });
+// In sequenza sullo stesso centro di controllo: ripetere un test non avrebbe senso (il centro resta già configurato)
+test.describe.configure({ mode: 'serial', retries: 0 });
 let page;
 let context;
 // axe richiede una pagina creata da un contesto esplicito
