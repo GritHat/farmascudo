@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Cronache di Valdora – quotidiano online (FITTIZIO)</title>
+<style>
+  body { margin: 0; font: 17px/1.6 Georgia, "Times New Roman", serif; background: #fff; color: #1d1d1f; }
+  .bar { background: #111; color: #ddd; font: 13px/1 system-ui, sans-serif; padding: 8px 20px; display: flex; justify-content: space-between; }
+  header { border-bottom: 3px double #1d1d1f; text-align: center; padding: 18px 16px 10px; }
+  header h1 { font: 900 44px/1 Georgia, serif; margin: 0; letter-spacing: -.02em; }
+  header small { font: 13px system-ui, sans-serif; color: #666; }
+  nav { display: flex; gap: 22px; justify-content: center; flex-wrap: wrap; font: 700 14px system-ui, sans-serif; text-transform: uppercase; letter-spacing: .04em; padding: 10px; border-bottom: 1px solid #ddd; }
+  .ad { font-family: system-ui, sans-serif; }
+  .ad-label { display: block; font: 600 10px/1 system-ui, sans-serif; color: #888; text-transform: uppercase; letter-spacing: .08em; margin-bottom: 4px; }
+  .leader { max-width: 970px; margin: 16px auto 0; padding: 0 16px; }
+  .leader .ad-box { height: 90px; border-radius: 8px; display: flex; align-items: center; justify-content: space-between; padding: 0 28px; background: linear-gradient(90deg, #2f5d3a, #6b8f4e); color: #fff; }
+  .leader b { font-size: 24px; }
+  .leader .btn { background: #fff; color: #2f5d3a; font-weight: 800; padding: 10px 18px; border-radius: 99px; }
+  .wrap { max-width: 1060px; margin: 0 auto; padding: 24px 16px; display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 36px; }
+  .kicker { font: 800 13px system-ui, sans-serif; color: #b3261e; text-transform: uppercase; letter-spacing: .06em; }
+  .story h2 { font: 800 38px/1.12 Georgia, serif; margin: 6px 0 10px; }
+  .story .sub { font-size: 20px; color: #444; margin: 0 0 14px; }
+  .by { font: 13px system-ui, sans-serif; color: #777; border-top: 1px solid #eee; border-bottom: 1px solid #eee; padding: 8px 0; margin-bottom: 18px; }
+  .photo { height: 280px; border-radius: 6px; background: linear-gradient(160deg, #9fb7c9, #5f7f99); display: grid; place-items: center; color: #fff; font: 700 15px system-ui, sans-serif; margin-bottom: 18px; }
+  .sponsor { background: #f6f6f6; border: 1px solid #e4e4e4; border-radius: 12px; overflow: hidden; margin: 22px 0; display: grid; grid-template-columns: 200px 1fr; font-family: system-ui, sans-serif; }
+  .sponsor .img { background: linear-gradient(135deg, #8e24aa, #e91e63); color: #fff; display: grid; place-items: center; font: 900 26px system-ui; min-height: 190px; text-align: center; }
+  .sponsor .txt { padding: 16px 18px; }
+  .sponsor h3 { margin: 4px 0 6px; font-size: 19px; }
+  .sponsor p { margin: 0 0 10px; font-size: 15px; color: #444; }
+  .sponsor .go { display: inline-block; background: #1a73e8; color: #fff; padding: 8px 16px; border-radius: 6px; font-weight: 700; text-decoration: none; }
+  aside { font-family: system-ui, sans-serif; }
+  aside .box { margin-bottom: 24px; }
+  aside iframe { display: block; width: 300px; height: 250px; border: 0; border-radius: 8px; }
+  .local-ad { height: 250px; border-radius: 8px; background: #fff7e0; border: 1px solid #f0dca0; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 16px; box-sizing: border-box; }
+  .local-ad b { font-size: 22px; color: #7a4b00; }
+  .most h4 { font: 800 14px system-ui, sans-serif; text-transform: uppercase; letter-spacing: .05em; border-bottom: 2px solid #1d1d1f; padding-bottom: 6px; margin: 0 0 8px; }
+  .most ol { padding-left: 20px; margin: 0; font: 600 15px/1.4 Georgia, serif; } .most li { margin: 8px 0; }
+  .feed { max-width: 1060px; margin: 0 auto; padding: 0 16px 40px; font-family: system-ui, sans-serif; }
+  .feed h4 { font-size: 13px; color: #777; text-transform: uppercase; letter-spacing: .06em; margin: 0 0 10px; }
+  .feed .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+  .feed .item { border-radius: 10px; overflow: hidden; background: #fafafa; border: 1px solid #eee; }
+  .feed .item .img { height: 140px; display: grid; place-items: center; color: #fff; font-weight: 800; font-size: 20px; text-align: center; padding: 8px; }
+  .feed .item p { margin: 10px 12px 12px; font-weight: 700; font-size: 15px; line-height: 1.35; }
+  .feed .item small { display: block; color: #888; font-weight: 500; margin-top: 4px; }
+  footer { border-top: 1px solid #ddd; padding: 18px; text-align: center; font: 13px system-ui, sans-serif; color: #777; }
+  @media (max-width: 860px) { .wrap { grid-template-columns: 1fr; } .feed .grid { grid-template-columns: 1fr; } .sponsor { grid-template-columns: 1fr; } .leader .ad-box { padding: 0 14px; } .leader b { font-size: 17px; } }
+</style></head>
+<body>
+<div class="bar"><span>Sabato 6 dicembre</span><span>Sito di notizie FITTIZIO per la demo di FarmaScudo</span></div>
+<header><h1>Cronache di Valdora</h1><small>Il quotidiano online della valle · dal 1998</small></header>
+<nav><span>Cronaca</span><span>Salute</span><span>Sport</span><span>Cultura</span><span>Economia</span><span>Meteo</span></nav>
+
+<div class="leader ad"><span class="ad-label">Pubblicità</span>
+  <div class="ad-box"><span><b>Agriturismo Le Querce</b><br>Weekend in collina con cena tipica</span><span class="btn">da 89 € ›</span></div>
+</div>
+
+<div class="wrap">
+  <main class="story">
+    <span class="kicker">Salute</span>
+    <h2>Influenza, il picco è atteso a gennaio: i consigli dei medici di famiglia</h2>
+    <p class="sub">Riposo, acqua e niente antibiotici "fai da te". In farmacia i prodotti da banco per la febbre: chiedere sempre consiglio al farmacista.</p>
+    <div class="by">di Redazione Salute · 6 dicembre · 4 minuti di lettura</div>
+    <div class="photo">Ambulatorio di medicina generale (foto di repertorio)</div>
+    <p>Con il calo delle temperature aumentano i casi di sindrome influenzale in tutta la valle. Secondo i medici di famiglia il picco arriverà nelle prime settimane di gennaio, come negli ultimi anni.</p>
+    <p>"La maggior parte delle persone guarisce in una settimana con riposo e liquidi", spiega il dottor Paolo Neri, medico di base a Valdora. "Gli antibiotici non servono contro i virus: vanno presi solo se li prescrive il medico".</p>
+
+    <div class="sponsor ad" data-fs-card data-fs-kind="sponsored">
+      <div class="img">PENNE<br>DIMAGRANTI</div>
+      <div class="txt"><span class="ad-label">Sponsorizzato · Linea Perfetta Shop</span>
+        <h3>-10 kg in 30 giorni con Ozempic e Mounjaro, SENZA RICETTA</h3>
+        <p>Le penne dimagranti usate dalle star, a casa tua in 24 ore. Spedizione discreta, paghi con ricarica Postepay. Ultimi pezzi!</p>
+        <a class="go" href="farmacia-illegale.html">Ordina ora</a></div>
+    </div>
+
+    <p>Per i più fragili, anziani e persone con malattie croniche, resta raccomandato il vaccino antinfluenzale, gratuito negli ambulatori e in molte farmacie della provincia.</p>
+    <p>Attenzione infine alle offerte di "cure miracolose" che circolano sui social e nelle pubblicità online: i farmaci con obbligo di ricetta non si possono vendere su internet.</p>
+  </main>
+
+  <aside>
+    <div class="box ad"><span class="ad-label">Pubblicità</span><iframe src="banner-pillole.html" title="Pubblicità" loading="eager"></iframe></div>
+    <div class="box ad"><span class="ad-label">Pubblicità</span><div class="local-ad"><b>Ferramenta Bassi</b><p>Saldi d'inverno su stufe e attrezzi da giardino.<br>Via Roma 12, Valdora</p></div></div>
+    <div class="box most"><h4>I più letti</h4><ol><li>Neve in arrivo sul passo: catene obbligatorie da lunedì</li><li>Mercatino di Natale, 40 bancarelle in piazza</li><li>Nuova pista ciclabile lungo il fiume</li></ol></div>
+  </aside>
+</div>
+
+<section class="feed"><h4>Contenuti sponsorizzati</h4>
+  <div class="grid">
+    <div class="item ad"><div class="img" style="background:linear-gradient(135deg,#4e7d9e,#2c4a63)">10 borghi d'inverno</div><p>I borghi più belli da visitare con la neve<small>Sponsorizzato · Viaggi in Italia</small></p></div>
+    <div class="item ad" data-fs-card data-fs-kind="sponsored"><div class="img" style="background:linear-gradient(135deg,#c2185b,#6a1b9a)">Il "segreto" per dimagrire</div><p>Il farmaco per dimagrire di cui tutti parlano: semaglutide in compresse, nessuna prescrizione richiesta. Scrivi su Telegram<small>Sponsorizzato · BeautySlim</small></p></div>
+    <div class="item ad"><div class="img" style="background:linear-gradient(135deg,#d08a2e,#9a5b14)">Zuppe di montagna</div><p>Cinque zuppe calde della tradizione, pronte in 30 minuti<small>Sponsorizzato · Cucina Facile</small></p></div>
+  </div>
+</section>
+<footer>Cronache di Valdora · testata FITTIZIA creata per mostrare FarmaScudo su un sito lecito con pubblicità</footer>
+
+<script>
+  // Popup pubblicitario aperto senza un clic (comportamento tipico delle reti di "popunder")
+  setTimeout(() => { window.open('https://popads.example/offerta-pillole', '_blank', 'width=500,height=400'); }, 3500);
+</script>
+<script src="protect.js"></script>
+</body></html>

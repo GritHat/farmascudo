@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Sito bloccato – FarmaScudo</title>
+<link rel="stylesheet" href="content.css"></head>
+<body style="margin:0">
+<div class="fs-overlay" role="alertdialog" aria-labelledby="h" aria-describedby="d">
+  <div class="fs-top">
+    <span class="fs-brand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg> FarmaScudo</span>
+    <span class="fs-site"><span class="fs-dot"></span><span id="pill">Sito nella lista nera</span></span>
+  </div>
+  <div class="fs-box">
+    <section class="fs-hero">
+      <div class="fs-shield"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9.5 9.5 5 5m0-5-5 5"/></svg></div>
+      <span class="fs-pill">Ti abbiamo protetto</span>
+      <h1 id="h" tabindex="-1">Questo sito vende farmaci falsi o illegali</h1>
+      <p class="fs-lead" id="d">È nella lista nera di FarmaScudo: non l'abbiamo nemmeno aperto, così la tua salute e i dati della tua carta restano al sicuro.</p>
+      <div class="fs-actions">
+        <button class="fs-btn fs-primary" id="back"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5m7 7-7-7 7-7"/></svg> Torna indietro</button>
+        <button class="fs-btn" id="listen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg> Ascolta</button>
+      </div>
+    </section>
+    <section class="fs-section">
+      <h2><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4m0 4h.01"/></svg> Perché è pericoloso</h2>
+      <ul class="fs-reasons">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6m0-6 6 6"/></svg><span>Un farmaco falso può avere il principio attivo sbagliato, la dose sbagliata o nessun principio attivo.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6m0-6 6 6"/></svg><span>Non ha controlli di qualità: può contenere sostanze tossiche o contaminanti.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6m0-6 6 6"/></svg><span>Chi vende farmaci illegalmente spesso ruba anche i dati della carta.</span></li>
+      </ul>
+    </section>
+    <section class="fs-section fs-safe">
+      <h2><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg> Cosa fare invece</h2>
+      <ol class="fs-steps">
+        <li><b>Chiedi al medico o al farmacista</b>Ti consigliano il farmaco giusto, anche un equivalente che costa meno.</li>
+        <li><b>Online solo farmaci senza ricetta</b>I farmaci con ricetta si ritirano in farmacia: nessuno può venderli su internet, sui social o in chat.</li>
+        <li><b>Cerca il logo comune europeo</b>Cliccandolo si apre la pagina del Ministero della Salute con il nome della farmacia. Se non si apre, non fidarti.</li>
+      </ol>
+    </section>
+    <div class="fs-unlock" id="unlock-box" aria-live="polite"></div>
+  </div>
+</div>
+<script src="blocked.js"></script>
+</body></html>

@@ -1,0 +1,41 @@
+# Pubblicazione: con un tag v* (es. v1.2.0) compila installatori e APK e li allega alla release di GitHub.
+# I nomi dei file sono quelli che il centro di controllo scarica quando non ha gli installatori compilati in locale.
+name: Release
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: La versione del tag corrisponde a package.json
+        run: test "v$(node -p "require('./package.json').version")" = "${GITHUB_REF_NAME}"
+      - run: npm test
+      - uses: actions/setup-go@v5
+        with:
+          go-version: stable
+          cache-dependency-path: installer/gui/go.mod
+      - run: npm run installers
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.11.1'
+      - run: npm run android
+      - name: Release su GitHub
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$GITHUB_REF_NAME" dist/installers/* --title "FarmaScudo $GITHUB_REF_NAME" --generate-notes

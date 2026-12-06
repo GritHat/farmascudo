@@ -1,0 +1,39 @@
+{
+  "name": "farmascudo",
+  "version": "1.2.0",
+  "private": true,
+  "description": "Protezione dalla vendita online illegale di farmaci e dai prodotti non conformi: blocco di siti, inserzioni, messaggi e video, verifica dei prodotti, sensibilizzazione e protezione per tutta la famiglia",
+  "license": "UNLICENSED",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/GritHat/farmascudo.git"
+  },
+  "engines": {
+    "node": ">=18.18"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node scripts/build.mjs && node hub/server.mjs 8080",
+    "start:lan": "node scripts/build.mjs && node hub/server.mjs 8080 --host 0.0.0.0",
+    "agent": "node agent/agent.mjs --hub http://127.0.0.1:8080",
+    "update-data": "node scripts/update-data.mjs && node scripts/build.mjs",
+    "lint": "eslint .",
+    "test": "npm run test:unit && npm run test:integration",
+    "test:unit": "node --test tests/unit/*.test.*",
+    "test:integration": "node scripts/build.mjs && node --test --test-concurrency=1 tests/integration/*.test.*",
+    "test:e2e": "node scripts/build.mjs && playwright test",
+    "test:all": "npm run lint && npm test && npm run test:e2e",
+    "installers": "node scripts/build-installers.mjs",
+    "android": "node scripts/build-android.mjs",
+    "android:test": "node scripts/build-android.mjs test",
+    "media": "node scripts/record-media.mjs",
+    "uninstall-all": "sh installer/uninstall.sh"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@eslint/js": "^10.0.1",
+    "@playwright/test": "^1.65.2",
+    "eslint": "^10.16.0",
+    "globals": "^17.15.0"
+  }
+}

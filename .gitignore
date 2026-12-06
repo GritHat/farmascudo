@@ -1,12 +1,11 @@
-# Secrets / env
+# Segreti
 .env
 .env.*
-!.env.example
 *.pem
 *.key
 .claude/settings.local.json
 
-# OS / editor
+# Sistema operativo / editor
 .DS_Store
 Thumbs.db
 .idea/
@@ -16,35 +15,28 @@ Thumbs.db
 
 # Node
 node_modules/
-dist/
-build/
-.next/
-.turbo/
-.vercel/
 npm-debug.log*
-yarn-error.log*
-pnpm-debug.log*
 
-# Python
-__pycache__/
-*.py[cod]
-.venv/
-venv/
-.pytest_cache/
-.mypy_cache/
-.ipynb_checkpoints/
+# Output della build (npm run build, npm run installers, npm run android)
+dist/
+app/lib/
+extension/lib/
+extension/icons/
+extension/_metadata/
 
-# Dati pesanti / scaricati
-data/raw/
-*.pdf.download
-
-# FarmaScudo: stato locale del centro di controllo
+# Stato locale del centro di controllo
 hub-data/
 
-# FarmaScudo: file generati da Chrome caricando l'estensione
-**/extension/_metadata/
-**/android/.gradle/
-**/android/build/
-**/android/app/build/
-**/android/local.properties
-**/android/app/src/main/assets/www/
+# Test end-to-end
+test-results/
+playwright-report/
+blob-report/
+coverage/
+
+# Android
+android/.gradle/
+android/.kotlin/
+android/build/
+android/app/build/
+android/local.properties
+android/app/src/main/assets/www/
