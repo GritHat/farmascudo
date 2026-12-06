@@ -110,3 +110,12 @@ Ogni push esegue la [CI](.github/workflows/ci.yml): lint, test su Node 20/22/24,
 AIFA (Contrasto al crimine farmaceutico, Banca dati dei farmaci) · Ministero della Salute (vendita online, open data di farmacie e parafarmacie) · OMS (allerte su prodotti medici falsificati) · D.Lgs. 17/2014, 219/2006, 169/2004 · Reg. (UE) 1169/2011, 2022/860 · Reg. (CE) 1924/2006 · Reg. (UE) 432/2012.
 
 FarmaScudo non fa diagnosi e non dà consigli terapeutici: rimanda sempre a medico e farmacista.
+
+## Il team
+
+FarmaScudo è nato alla Beautiful Hack Roma 2026 di Codemotion.
+
+- Danilo Amalfitano
+- Emanuele Ciotola
+- Federico Dellini
+- Ignazio Crocchiolo - [GritHat](https://github.com/GritHat)
