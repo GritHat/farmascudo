@@ -3,7 +3,7 @@
   "version": "1.2.0",
   "private": true,
   "description": "Protezione dalla vendita online illegale di farmaci e dai prodotti non conformi: blocco di siti, inserzioni, messaggi e video, verifica dei prodotti, sensibilizzazione e protezione per tutta la famiglia",
-  "license": "UNLICENSED",
+  "license": "MIT",
   "repository": {
     "type": "git",
     "url": "https://github.com/GritHat/farmascudo.git"

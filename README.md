@@ -119,3 +119,7 @@ FarmaScudo è nato alla Beautiful Hack Roma 2026 di Codemotion.
 - Emanuele Ciotola
 - Federico Dellini
 - Ignazio Crocchiolo - [GritHat](https://github.com/GritHat)
+
+## Licenza
+
+[MIT](LICENSE). I componenti di terze parti mantengono le proprie licenze (elenco in [app/vendor/README.md](app/vendor/README.md)).
